@@ -6,7 +6,7 @@
 This project implements a short-term CPU scheduler simulator with four scheduling algorithms, process management, performance analysis, and optimization techniques.
 
 ### Group Members
-1. Saad Tariq (231193) - Lead
+1. Saad Tariq (231193) 
 2. Adeel Alvi (231179) 
 3. Hurr Abbas (231295)
 
